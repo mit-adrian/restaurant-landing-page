@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST="{\"pages\":{},\"app\":{\"/Users/adrian/restaurant-landing/app/layout\":[\"static/media/4e0f5deabd72edae-s.p.woff2\",\"static/media/f66bafdfd17489ea-s.p.woff2\",\"static/media/a68ec5e68223829a-s.p.woff2\",\"static/media/e4af272ccee01ff0-s.p.woff2\"]},\"appUsingSizeAdjust\":true,\"pagesUsingSizeAdjust\":false}"
